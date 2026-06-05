@@ -3,12 +3,12 @@ kind: Framework
 metadata:
   id: nist-800-53
   name: NIST 800-53
-  version: v0.1.0
-  description: "NIST 800-53 Rev. 5 controls (subset)."
+  version: v0.2.0
+  description: "NIST 800-53 Rev. 5 controls (subset, ships real Rego from v0.2.0)."
   authors: ["concord-dev"]
 
 spec:
   control_packs:
     - source: ghcr.io/concord-dev/concord-controlpack-nist-800-53
-      version: ^v0.1.0
-      reason: "Primary NIST 800-53 control set"
+      version: ">=v0.2.0,<v1.0.0"
+      reason: "Primary NIST 800-53 control set (v0.2.0 = real Rego, not stubs)"
