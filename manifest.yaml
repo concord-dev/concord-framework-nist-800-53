@@ -1,0 +1,14 @@
+apiVersion: concord.dev/v1
+kind: Framework
+metadata:
+  id: nist-800-53
+  name: NIST 800-53
+  version: v0.1.0
+  description: "NIST 800-53 Rev. 5 controls (subset)."
+  authors: ["concord-dev"]
+
+spec:
+  control_packs:
+    - source: ghcr.io/concord-dev/concord-controlpack-nist-800-53
+      version: ^v0.1.0
+      reason: "Primary NIST 800-53 control set"
